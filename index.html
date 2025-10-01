@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>اسمك - صفحة شخصية</title>
+  <style>
+    body{font-family: system-ui,Segoe UI,Arial; margin:0; padding:0; background:#f6f7fb; color:#111; direction:rtl}
+    .container{max-width:900px;margin:40px auto;padding:28px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(20,20,50,0.06)}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;background:#e9eef8;display:flex;align-items:center;justify-content:center;font-size:36px;color:#2b6cb0}
+    h1{margin:0;font-size:24px}
+    p.lead{color:#444;margin-top:6px}
+    nav{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+    .btn{padding:8px 12px;border-radius:8px;border:1px solid #e1e6f1;background:#fff;text-decoration:none;color:#0b4f8a;font-weight:600}
+    .section{margin-top:20px}
+    footer{margin-top:28px;color:#666;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .card{padding:12px;border-radius:10px;border:1px solid #eef2fb;background:#fbfdff}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">م</div>
+      <div>
+        <h1>اسمك هنا</h1>
+        <p class="lead">مُهتم بالتجارة الإلكترونية — بيع أجهزة إلكترونية واكسسوارات كمبيوتر. أقوم بإدارة صفحات تجارية وأحب القراءة في التاريخ والإدارة.</p>
+        <nav>
+          <a class="btn" href="#about">عنّي</a>
+          <a class="btn" href="#products">المنتجات</a>
+          <a class="btn" href="#contact">تواصل</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="about" class="section">
+      <h2>عنّي</h2>
+      <p>سيرة قصيرة: بائع ومُهتم بالتقنيات، بدأت صفحة تجارية لبيع قطع وإكسسوارات اللابتوب. أبني حالياً وجودي على الإنترنت بموقع بسيط يعرض خدماتي ومنتجاتي.</p>
+    </section>
+
+    <section id="products" class="section">
+      <h2>أخذ فكرة عن المنتجات</h2>
+      <div class="grid">
+        <div class="card"><strong>شاحن لاب توب</strong><div>موديل X - حالة ممتازة</div></div>
+        <div class="card"><strong>سماعات بلوتوث</strong><div>حالة جديدة، جودة صوت جيدة</div></div>
+        <div class="card"><strong>كيبورد ميكانيكي</strong><div>مفتاح أحمر، إضاءة RGB</div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>تواصل</h2>
+      <p>لو مهتم أو عايز تسأل: راسلني على الإيميل <strong>your@email.com</strong> أو ابعت رسالة على <strong>صفحتك على فيسبوك</strong>.</p>
+      <!-- لو تستخدم Formspree أو Google Forms تقدر تحط هنا فورم -->
+    </section>
+
+    <footer>
+      © <span id="year"></span> اسمك — تم بناؤه بـ ❤️ — صفحة مجانية
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+      </html>
