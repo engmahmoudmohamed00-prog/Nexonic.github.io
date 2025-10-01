@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>اسمك - صفحة شخصية</title>
+  <title>محمود - الصفحة الشخصية</title>
   <style>
     body{font-family: system-ui,Segoe UI,Arial; margin:0; padding:0; background:#f6f7fb; color:#111; direction:rtl}
     .container{max-width:900px;margin:40px auto;padding:28px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(20,20,50,0.06)}
@@ -12,11 +12,22 @@
     h1{margin:0;font-size:24px}
     p.lead{color:#444;margin-top:6px}
     nav{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
-    .btn{padding:8px 12px;border-radius:8px;border:1px solid #e1e6f1;background:#fff;text-decoration:none;color:#0b4f8a;font-weight:600}
+    .btn{padding:8px 12px;border-radius:8px;border:1px solid #e1e6f1;background:#fff;text-decoration:none;color:#0b4f8a;font-weight:600;transition:0.2s}
+    .btn:hover{background:#0b4f8a;color:#fff}
     .section{margin-top:20px}
     footer{margin-top:28px;color:#666;font-size:14px}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
     .card{padding:12px;border-radius:10px;border:1px solid #eef2fb;background:#fbfdff}
+    .contact-buttons{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
+    .whatsapp-btn,.facebook-btn{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:bold;transition:0.2s
+    }
+    .whatsapp-btn{background:#25D366;color:#fff}
+    .whatsapp-btn:hover{background:#1ebe5d}
+    .facebook-btn{background:#1877f2;color:#fff}
+    .facebook-btn:hover{background:#145dbf}
+    .icon{width:20px;height:20px;fill:#fff}
   </style>
 </head>
 <body>
@@ -24,8 +35,8 @@
     <header>
       <div class="avatar">م</div>
       <div>
-        <h1>اسمك هنا</h1>
-        <p class="lead">مُهتم بالتجارة الإلكترونية — بيع أجهزة إلكترونية واكسسوارات كمبيوتر. أقوم بإدارة صفحات تجارية وأحب القراءة في التاريخ والإدارة.</p>
+        <h1>محمود محمد</h1>
+        <p class="lead">تاجر إلكترونيات وإكسسوارات كمبيوتر ولابتوب — أوفّر منتجات موثوقة بأسعار مناسبة.</p>
         <nav>
           <a class="btn" href="#about">عنّي</a>
           <a class="btn" href="#products">المنتجات</a>
@@ -36,29 +47,41 @@
 
     <section id="about" class="section">
       <h2>عنّي</h2>
-      <p>سيرة قصيرة: بائع ومُهتم بالتقنيات، بدأت صفحة تجارية لبيع قطع وإكسسوارات اللابتوب. أبني حالياً وجودي على الإنترنت بموقع بسيط يعرض خدماتي ومنتجاتي.</p>
+      <p>أعمل في مجال بيع الإلكترونيات وإكسسوارات الكمبيوتر واللابتوب. هدفي تقديم منتجات عالية الجودة مع خدمة موثوقة وسريعة.</p>
     </section>
 
     <section id="products" class="section">
       <h2>أخذ فكرة عن المنتجات</h2>
       <div class="grid">
-        <div class="card"><strong>شاحن لاب توب</strong><div>موديل X - حالة ممتازة</div></div>
-        <div class="card"><strong>سماعات بلوتوث</strong><div>حالة جديدة، جودة صوت جيدة</div></div>
-        <div class="card"><strong>كيبورد ميكانيكي</strong><div>مفتاح أحمر، إضاءة RGB</div></div>
+        <div class="card"><strong>شاحن لاب توب</strong><div>موديلات مختلفة — جودة ممتازة</div></div>
+        <div class="card"><strong>سماعات بلوتوث</strong><div>جودة صوت عالية — سعر مناسب</div></div>
+        <div class="card"><strong>كيبورد ميكانيكي</strong><div>إضاءة RGB — متانة عالية</div></div>
       </div>
     </section>
 
     <section id="contact" class="section">
       <h2>تواصل</h2>
-      <p>لو مهتم أو عايز تسأل: راسلني على الإيميل <strong>your@email.com</strong> أو ابعت رسالة على <strong>صفحتك على فيسبوك</strong>.</p>
-      <!-- لو تستخدم Formspree أو Google Forms تقدر تحط هنا فورم -->
+      <p>📧 البريد الإلكتروني: <a href="mailto:eng.mahmoudmohamed00@gmail.com">eng.mahmoudmohamed00@gmail.com</a></p>
+      <p>📱 الهاتف: <a href="tel:01108621601">01108621601</a></p>
+      <div class="contact-buttons">
+        <!-- زر واتساب -->
+        <a class="whatsapp-btn" href="https://wa.me/201108621601?text=مرحبًا%20محمود،%20مهتم%20بالمنتجات%20المعروضة" target="_blank">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16.002 3.002a12.94 12.94 0 0 0-11.298 19.52l-1.198 4.374 4.496-1.176a12.933 12.933 0 0 0 8 2.634h.006a12.944 12.944 0 0 0 12.934-12.936c0-7.16-5.82-12.936-12.94-12.936zm7.646 18.482c-.326.918-1.884 1.734-2.59 1.852-.67.11-1.546.158-2.498-.158-.576-.184-1.318-.432-2.28-.848-4.016-1.742-6.612-5.992-6.814-6.272-.198-.28-1.63-2.17-1.63-4.136s1.034-2.93 1.4-3.326c.326-.37.862-.54 1.146-.54.282 0 .57 0 .822.014.262.014.62-.1.97.738.354.852 1.202 2.94 1.31 3.154.108.218.18.47.036.75-.146.282-.218.47-.434.72-.216.252-.456.56-.65.752-.216.218-.442.456-.19.896.262.44 1.166 1.918 2.5 3.108 1.72 1.532 3.166 2.012 3.61 2.228.444.218.698.188.958-.112.26-.298 1.106-1.29 1.402-1.732.292-.442.584-.37.97-.218.394.154 2.49 1.176 2.916 1.39.426.218.71.326.81.508.1.188.1 1.084-.226 2.002z"/></svg>
+          واتساب
+        </a>
+        <!-- زر فيسبوك -->
+        <a class="facebook-btn" href="https://www.facebook.com/share/1CS9bW75Nt/" target="_blank">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M19 6h5V0h-5c-5.523 0-10 4.477-10 10v4H4v6h5v12h6V20h5.064l.936-6H15v-4c0-1.103.897-2 2-2z"/></svg>
+          فيسبوك
+        </a>
+      </div>
     </section>
 
     <footer>
-      © <span id="year"></span> اسمك — تم بناؤه بـ ❤️ — صفحة مجانية
+      © <span id="year"></span> محمود محمد — تم بناؤه بـ ❤️ على GitHub Pages
     </footer>
   </div>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
-      </html>
+</html>
